@@ -1,0 +1,63 @@
+# ========================
+# Python General
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.log
+*.tmp
+*.swp
+
+# ========================
+# VSCode & Dev Env
+# ========================
+.vscode/
+.idea/
+.env
+*.code-workspace
+*.DS_Store
+
+# ========================
+# Python Virtual Env
+# ========================
+drunk_env/
+venv/
+.env/
+
+# ========================
+# Machine Learning Models & Data
+# ========================
+*.pkl
+*.pt
+*.h5
+*.onnx
+*.joblib
+*.dat
+*.csv
+*.npy
+*.npz
+*.zip
+
+# ========================
+# Raspberry Pi Pico & MicroPython
+# ========================
+micropython.uf2
+.build/
+.micropico/
+*.uf2
+
+# ========================
+# Jupyter/IPython
+# ========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ========================
+# System Files
+# ========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

@@ -1,0 +1,4 @@
+{
+  "port": "COM5", 
+  "main": "tremor_detection.py"
+}
